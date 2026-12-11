@@ -1204,6 +1204,20 @@ Description:  CLI tool for working with DICOM and DICOM JSON
 
 Package:      dcmfx
 Architecture: arm64
+Version:      0.58.2
+Section: utils
+Maintainer:   HeartLab Ltd. <dcmfx@heartlab.com>
+Filename: pool/main/dcmfx_0.58.2_arm64.deb
+Size: 10122074
+MD5sum: f6c222eb3be1ff6b8af97bf3300fe6e0
+SHA1: 8372ddaecd6b1f8dfebd5b0393c6f207b936e093
+SHA256: 4aa1608f4cd8f02b78f2d60e09e313ee4693f6273fd72d63f2694d0b7389505d
+SHA512: 0d38365a24a65412ddba16cbb02f740e42968c9b0b95e22dfd80b1903d067f16ae3c92b907ffe78e9b5396125261f5220844cf82d03d9d4887aefc37df9f7f71
+Homepage:     https://dcmfx.github.io
+Description:  CLI tool for working with DICOM and DICOM JSON
+
+Package:      dcmfx
+Architecture: arm64
 Version:      0.6.0
 Section: utils
 Maintainer:   Richard Viney <richard.viney@gmail.com>
